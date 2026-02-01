@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Token dApp</title>
+  <script src="https://cdn.jsdelivr.net/npm/ethers@6.16.0/dist/ethers.umd.min.js"></script>
+</head>
+<body>
+  <h1> Token dApp</h1>
+
+  <button onclick="connectWallet()">Connect Wallet</button>
+  <p id="wallet"></p>
+
+  <h2>ERC-20 Token</h2>
+  <p>Name: <span id="tokenName"></span></p>
+  <p>Symbol: <span id="tokenSymbol"></span></p>
+  <p>Balance: <span id="tokenBalance"></span></p>
+
+  <h3>Transfer ERC-20</h3>
+  <input type="text" id="toAddress" placeholder="Recipient address">
+  <input type="text" id="amount" placeholder="Amount">
+  <button onclick="transferToken()">Send</button>
+  <p id="txHash"></p>
+
+  <h2>ERC-721 NFT</h2>
+  <button onclick="loadNFTs()">Load NFTs</button>
+  <ul id="nftList"></ul>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+<!-- PART 3 — dApp Frontend Development  -->
